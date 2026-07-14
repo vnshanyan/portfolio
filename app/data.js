@@ -14,7 +14,7 @@ export const profile = {
 
   // Social links — leave a value empty ("") to hide that link.
   // IMPORTANT: set githubUsername to enable the live Projects feed.
-  githubUsername: "varduhi-nshanyan", // TODO: replace with your real GitHub username
+  githubUsername: "vnshanyan", // TODO: replace with your real GitHub username
   linkedin: "https://www.linkedin.com/in/", // TODO
   twitter: "", // optional
 
